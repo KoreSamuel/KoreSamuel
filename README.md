@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Web developer
 -------------
 
-- 8+ years of front-end experience
+- 10+ years of front-end experience
 - Proficient in Java(Type)script
 - Occasionally write in Python/Java
 - Have worked in large companies, unicorn startups, and foreign enterprises, doing a bit of everything
